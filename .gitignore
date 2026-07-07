@@ -1,0 +1,12 @@
+# Ignore everything
+*
+
+# Don't ignore directories (so Git can find the files)
+!*/
+
+# Keep only these files
+!config.yaml
+!count_gaps.py
+
+# Ignore the .gitignore file itself? No, keep it tracked
+!.gitignore

@@ -1,0 +1,21 @@
+# config.yaml
+
+paths:
+  model_weights: "weights/best.pt"
+  video_target: "test video 1.mp4"
+  dataset: "data.yaml"
+
+# Your dataset classes from data.yaml
+classes:
+  0: "end_cap_screw"
+  1: "spring"
+  2: "wheel"
+
+inference_settings:
+  imgsz: 320
+  conf_threshold: 0.40
+  iou_threshold: 0.50
+  max_det: 100
+  stream: true
+  save: true
+  show: false
